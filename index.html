@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tizi Brasa Churrasco</title>
+<meta name="claude:search" content="Site de apresentação (landing page) do Tizi Brasa, buffet de churrasco com pão de alho artesanal. Mostra os pratos, como funciona a festa e um pedido de orçamento que monta a mensagem de WhatsApp. Visual rústico em preto, bege e vermelho, com ilustrações de carnes na brasa.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--noite:#130d08;--carvao:#22170f;--bege:#e0cfab;--claro:#f3e6c8;--verm:#a32615;--brasa:#f27a2a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--noite);color:var(--claro);font:17px/1.55 Barlow,"Segoe UI",sans-serif;overflow-x:clip;color-scheme:dark}
+h1,h2,h3{font-family:"Alfa Slab One",Rockwell,Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,60px)}h2{font-size:clamp(30px,4vw,46px)}h3{font-size:23px}
+p{margin:0;max-width:60ch}a{color:inherit}
+.band{padding:clamp(52px,7vw,96px) max(5vw,18px)}.in{max-width:1180px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 26px;background:var(--verm);color:#fff6e2;font-weight:700;font-size:18px;text-decoration:none;border-radius:4px;transition:background .2s}
+.btn:hover{background:#c23420}.btn svg{width:22px;height:22px;flex:none}
+:focus-visible{outline:3px solid var(--brasa);outline-offset:3px}
+
+nav{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:0 26px;font-weight:600}
+nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+header{position:relative;overflow:hidden;background:radial-gradient(ellipse 75% 55% at 50% 100%,#8c2a10,#3d170a 55%,transparent)}
+.topo{padding:14px max(5vw,18px) 0}
+.abre{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;padding-top:8px}
+.abre img{width:100%;height:auto;display:block}
+.abre p{font-size:20px;margin:18px 0 26px;max-width:46ch}
+.cena{display:block;width:100%;height:clamp(300px,33vw,460px);margin-top:6px}
+.fg{transform-box:fill-box;transform-origin:50% 100%;animation:fogo 2.6s ease-in-out infinite alternate}
+.fg:nth-child(2n){animation-duration:1.9s}.fg:nth-child(3n){animation-duration:3.3s}
+@keyframes fogo{to{transform:scale(.93,1.14)}}
+.fag{position:absolute;bottom:80px;width:5px;height:5px;border-radius:50%;background:#ffb053;animation:sobe 6s linear infinite;opacity:0}
+@keyframes sobe{10%{opacity:1}100%{transform:translate(40px,-420px);opacity:0}}
+
+#pao{background:var(--verm);color:#fff1d6}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.duo p{margin-top:18px;font-size:19px}.duo>svg{width:100%;display:block}
+#pratos{background:var(--bege);color:#1b110a}
+#pratos .in>p{margin-top:12px}
+.grade{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
+.grade article{background:var(--noite);color:var(--claro);border-radius:6px;overflow:hidden}
+.grade svg{display:block;width:100%;height:220px;padding:22px 22px 0}
+.grade div{padding:16px 20px 24px}.grade p{margin-top:8px;line-height:1.45}
+.nota{font-size:15px;opacity:.85}
+.passos{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.passos li{border-top:3px solid var(--verm);padding-top:18px}.passos p{margin-top:8px}
+.festas{display:flex;flex-wrap:wrap;gap:6px 30px;margin:46px 0 0;padding:0;list-style:none;font:400 clamp(20px,2.6vw,30px)/1.3 "Alfa Slab One",Rockwell,serif;color:var(--bege)}
+.festas li:not(:last-child)::after{content:"★";color:#c8391f;font-size:.6em;margin-left:30px;vertical-align:.2em}
+
+#orcamento{background:var(--bege);color:#1b110a}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{font-weight:600;display:grid;gap:6px;align-content:start}.todo{grid-column:1/-1}
+input,select{font:500 17px Barlow,sans-serif;width:100%;height:50px;padding:0 14px;border:2px solid #1b110a;border-radius:4px;background:#fbf3df;color:#1b110a;color-scheme:light}
+.dados{margin:28px 0 0;display:grid;gap:14px}.dados dt{font-weight:600;font-size:15px}.dados dd{margin:0;font-size:20px;font-weight:700}
+.falta{border:2px dashed currentColor;border-radius:4px;padding:1px 10px;font-weight:600;font-size:16px;display:inline-block}
+footer{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;padding:32px max(5vw,18px)}footer img{width:84px;height:84px}
+footer a{color:var(--bege);font-weight:600}.linkt{background:none;border:0;cursor:pointer;font:inherit;font-weight:600;color:var(--bege);text-decoration:underline;text-underline-offset:4px;padding:0}
+
+/* Consentimento no formulário */
+.aceite{grid-column:1/-1;display:flex;gap:10px;align-items:flex-start;font-size:15px;font-weight:500;line-height:1.4}
+.aceite input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--verm)}
+.aceite .linkt{color:var(--verm)}
+.loc{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;font-size:15px}
+.loc button{min-height:44px;padding:8px 16px;border:2px solid #1b110a;border-radius:4px;background:#fbf3df;color:#1b110a;font:600 15px Barlow,sans-serif;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.loc button:hover{background:#efe2c2}.loc .st{font-weight:600}
+
+/* Modal do termo */
+dialog{width:min(720px,92vw);max-height:86vh;padding:0;border:0;border-radius:8px;background:var(--bege);color:#1b110a;box-shadow:0 18px 60px rgba(0,0,0,.6)}
+dialog::backdrop{background:rgba(10,6,3,.72)}
+.mcab{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 22px;background:var(--verm);color:#fff1d6}
+.mcab h3{color:#fff1d6}
+.mx{background:none;border:0;color:#fff1d6;font-size:30px;line-height:1;cursor:pointer;padding:0 4px}
+.mbody{padding:20px 26px 28px;overflow:auto}
+.mbody h4{font:700 18px Barlow,sans-serif;margin:22px 0 6px}.mbody h4:first-child{margin-top:0}
+.mbody p,.mbody li{font-size:15.5px;line-height:1.55;max-width:none}.mbody ul{padding-left:20px;margin:6px 0}
+.mark{background:#f6e3b0;border-left:4px solid var(--verm);padding:10px 14px;border-radius:0 4px 4px 0;font-size:14.5px;margin:8px 0}
+.ph{background:#f6d98c;padding:1px 6px;border-radius:3px;font-weight:600;white-space:nowrap}
+.mbody .btn{margin-top:22px;width:100%}
+
+/* Faixa discreta de consentimento */
+.cbar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fbfaf7;color:#1b110a;border-top:1px solid #d8d2c4;box-shadow:0 -4px 18px rgba(0,0,0,.18);padding:12px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:center}
+.cbar[hidden]{display:none}
+.cbar p{margin:0;max-width:62ch;font-size:13.5px;line-height:1.45;color:#3a322a}
+.cbar .linkt{color:var(--verm);font-size:inherit}
+.cacoes{display:flex;gap:10px;flex-wrap:wrap}
+.cbar button:not(.linkt){min-height:42px;padding:8px 18px;border-radius:5px;font:600 14px Barlow,sans-serif;cursor:pointer}
+.cok{background:var(--verm);color:#fff6e2;border:1px solid var(--verm)}
+.cver{background:#fff;color:#3a322a;border:1px solid #c7c0b1}
+
+@media(max-width:960px){.grade{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){
+nav{justify-content:center;gap:0 20px;font-size:16px}.abre{grid-template-columns:minmax(0,1fr);text-align:center;gap:20px}.abre img{width:210px;margin:auto}.abre p{font-size:18px;margin-inline:auto}
+.duo,.passos{grid-template-columns:minmax(0,1fr)}form .btn{padding-inline:14px}}
+@media(max-width:460px){.grade{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- Desenhos reaproveitados na página -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<filter id="rust" x="-20%" y="-60%" width="140%" height="220%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="6"/></filter>
+<linearGradient id="carne" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8f3a1c"/><stop offset="1" stop-color="#5a1d10"/></linearGradient>
+<linearGradient id="casca" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#eba648"/><stop offset="1" stop-color="#a9561b"/></linearGradient>
+<linearGradient id="lin" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c4512a"/><stop offset="1" stop-color="#74220f"/></linearGradient>
+</defs>
+<symbol id="picanha" viewBox="0 0 220 230"><g filter="url(#rust)">
+<path d="M18 198C2 70 55 12 110 12s108 58 92 186q-8 24-32 18-20-5-20-32c2-72-14-94-40-94s-42 22-40 94q0 27-20 32-24 6-32-18Z" fill="url(#carne)"/>
+<path d="M70 184c-2-72 14-94 40-94s42 22 40 94" fill="none" stroke="#c4533a" stroke-width="11"/>
+<path d="M22 186C10 76 58 22 110 22s100 54 88 164" fill="none" stroke="#f1cf8c" stroke-width="21" stroke-linecap="round"/>
+<path d="M18 160C16 76 62 17 110 17" fill="none" stroke="#fff0c9" stroke-width="6" stroke-linecap="round"/>
+<path d="M46 92l24 18M72 54l16 24M110 42v26M148 54l-16 24M174 92l-24 18M40 136l22 8M180 136l-22 8" stroke="#2c0f07" stroke-width="7" stroke-linecap="round"/>
+<path d="M152 24l10 12M188 82l12-2M34 84l-12-6M90 14l-2 14" stroke="#b46a25" stroke-width="6" stroke-linecap="round"/>
+</g></symbol>
+<symbol id="paozinho" viewBox="0 0 250 170"><g filter="url(#rust)">
+<path d="M14 98C10 44 52 18 125 18s115 26 111 80c-3 42-44 56-111 56S17 140 14 98Z" fill="url(#casca)"/>
+<path d="M22 112c18 30 54 36 103 36s86-6 104-36c-4 32-44 44-104 44s-98-12-103-44Z" fill="#6d300f"/>
+<path d="M30 70c14-28 48-42 90-43" fill="none" stroke="#ffd88c" stroke-width="7" stroke-linecap="round"/>
+<g fill="#fff0c2" stroke="#7b3a12" stroke-width="5"><path d="M54 118C46 82 60 50 82 40c14 24 8 58-6 82-8 8-18 6-22-4Z"/><path d="M110 122c-8-38 4-74 26-88 14 26 10 62-4 88-6 8-18 8-22 0Z"/><path d="M168 120c-6-34 2-64 20-78 18 22 16 54 2 78-6 8-18 8-22 0Z"/></g>
+<g fill="#4f7a2b"><path d="M66 70l9-4-3 10zM62 94l9 2-6 7zM72 54l6 2-4 6zM124 62l9-3-2 10zM118 90l10 2-6 8zM130 80l7-3-1 8zM122 110l8-2-3 8zM182 64l8-2-3 9zM176 88l10 1-6 8zM188 78l6-1-2 7zM180 108l8-2-3 8z"/></g>
+<path d="M74 120q4 22 0 30M184 118q4 16 0 26" stroke="#fff0c2" stroke-width="9" stroke-linecap="round" fill="none"/>
+</g></symbol>
+<symbol id="linguica" viewBox="0 0 250 170"><g filter="url(#rust)" fill="none" stroke-linecap="round">
+<path d="M36 62q90 62 178 0" stroke="#3c1108" stroke-width="58"/><path d="M36 58q90 62 178 0" stroke="url(#lin)" stroke-width="50"/>
+<path d="M36 44q90 60 170 2" stroke="#ef9160" stroke-width="6"/>
+<path d="M62 52l-12 40M100 66l-8 42M142 68l4 42M182 54l12 38" stroke="#2c0f07" stroke-width="8"/>
+<path d="M8 44l-6-10M242 44l6-10" stroke="#e0b071" stroke-width="7"/>
+</g></symbol>
+<symbol id="costela" viewBox="0 0 250 200"><g filter="url(#rust)">
+<g fill="#f3e2ba" stroke="#8a6a3c" stroke-width="3"><rect x="34" y="96" width="22" height="92" rx="11"/><rect x="78" y="100" width="22" height="94" rx="11"/><rect x="122" y="102" width="22" height="94" rx="11"/><rect x="166" y="100" width="22" height="94" rx="11"/><rect x="206" y="94" width="20" height="90" rx="10"/></g>
+<path d="M12 62C20 18 70 14 128 16s108 0 112 48c3 38 2 74-14 84-14 6-24-6-34 2-14 10-26 6-38 0-14-6-24 10-40 4-14-6-24-6-38 0-18 4-28-8-40-8-22-4-30-40-24-84Z" fill="url(#carne)"/>
+<path d="M18 58C28 24 74 22 128 23s98 0 106 36" fill="none" stroke="#f1cf8c" stroke-width="13" stroke-linecap="round"/>
+<path d="M66 60q8 40 0 78M110 62q8 40 0 80M154 62q8 40 0 78M198 60q8 38 0 74" fill="none" stroke="#32100a" stroke-width="8" stroke-linecap="round"/>
+<path d="M34 78q8 24 2 48M84 80q6 20 2 40M130 80q6 20 2 42M174 80q6 20 2 40" fill="none" stroke="#cf6a3a" stroke-width="6" stroke-linecap="round"/>
+</g></symbol>
+<symbol id="queijo" viewBox="0 0 250 170"><g filter="url(#rust)">
+<rect x="0" y="80" width="250" height="9" fill="#c9a26a"/>
+<g fill="#f6d98c" stroke="#8a4d17" stroke-width="4"><rect x="26" y="32" width="58" height="104" rx="9"/><rect x="96" y="32" width="58" height="104" rx="9"/><rect x="166" y="32" width="58" height="104" rx="9"/></g>
+<path d="M30 62l50-14M30 92l50-14M30 122l50-14M100 62l50-14M100 92l50-14M100 122l50-14M170 62l50-14M170 92l50-14M170 122l50-14" stroke="#9c4c14" stroke-width="9" stroke-linecap="round"/>
+</g></symbol>
+<symbol id="zap" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5 13.6c-.3.7-1.300 1.200-1.900 1.300-1 .1-2.300.1-5.200-2.100-2.300-1.900-3.500-4.100-3.500-5.400 0-1.200.7-2.200 1.500-2.300h.8c.3 0 .5.1.7.6l.8 1.900c.1.3 0 .5-.6 1.200-.2.2-.2.400 0 .700.9 1.500 2 2.300 3.500 3 .3.100.5.100.7-.1l.9-1.100c.2-.3.4-.3.7-.2l1.900.9c.4.200.4.900.1 1.600Z"/></symbol>
+</svg>
+
+<header>
+  <div class="topo"><div class="in">
+    <nav aria-label="Seções"><a href="#pao">Pão de alho</a><a href="#pratos">Pratos</a><a href="#festa">Sua festa</a><a href="#orcamento">Orçamento</a></nav>
+    <div class="abre">
+      <img src="logo.webp" width="600" height="600" alt="Tizi Brasa, buffet de churrasco">
+      <div>
+        <h1>O cheiro da brasa chega antes de todo convidado</h1>
+        <p>Carne pingando no carvão, pão de alho estalando na grelha e a sua festa inteira em volta. O Tizi cuida do fogo. Você aproveita.</p>
+        <a class="btn" href="#orcamento"><svg aria-hidden="true"><use href="#zap"/></svg>Pedir orçamento</a>
+      </div>
+    </div>
+  </div></div>
+  <svg class="cena" viewBox="0 0 1400 440" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Espeto com picanha, linguiça e pão de alho sobre a brasa acesa">
+    <g id="chamas"></g>
+    <rect x="-400" y="158" width="2200" height="11" fill="#cdbb98"/><rect x="-400" y="165" width="2200" height="4" fill="#6f5f48"/>
+    <use href="#linguica" x="-40" y="82" width="250" height="170"/>
+    <use href="#picanha" x="215" y="52" width="220" height="230"/>
+    <use href="#picanha" x="448" y="46" width="230" height="240"/>
+    <use href="#paozinho" x="690" y="74" width="266" height="181"/>
+    <use href="#picanha" x="966" y="52" width="220" height="230"/>
+    <use href="#paozinho" x="1194" y="78" width="250" height="170"/>
+    <g id="carvao"></g>
+  </svg>
+  <i class="fag" style="left:18%"></i><i class="fag" style="left:37%;animation-delay:2.2s"></i><i class="fag" style="left:58%;animation-delay:1.1s"></i><i class="fag" style="left:76%;animation-delay:3.6s"></i><i class="fag" style="left:90%;animation-delay:4.600s"></i>
+</header>
+
+<main>
+<section class="band" id="pao"><div class="in duo">
+  <svg viewBox="0 0 250 170" role="img" aria-label="Pão de alho dourado, recheado e com ervas"><use href="#paozinho"/></svg>
+  <div>
+    <h2>O pão de alho que some primeiro da mesa</h2>
+    <p>É o próprio Tizi quem faz. Casca dourada que estala na mordida, miolo macio e creme de alho derretendo até a ponta dos dedos.</p>
+    <p>Sai da grelha direto para a mão do convidado. Faça as contas com folga, porque ninguém come um só.</p>
+  </div>
+</div></section>
+
+<section class="band" id="pratos"><div class="in">
+  <h2>Do fogo direto para o prato</h2>
+  <p>Cada corte tem o seu tempo, a sua altura e o seu ponto. É isso que separa carne assada de churrasco.</p>
+  <div class="grade">
+    <article><svg aria-hidden="true"><use href="#picanha"/></svg><div><h3>Picanha</h3><p>Capa de gordura dourada, sal grosso e centro rosado, fatiada na hora.</p></div></article>
+    <article><svg aria-hidden="true"><use href="#costela"/></svg><div><h3>Costela</h3><p>Fogo baixo e paciência, até a carne soltar do osso sem precisar de faca.</p></div></article>
+    <article><svg aria-hidden="true"><use href="#linguica"/></svg><div><h3>Linguiça</h3><p>Pele tostada, suculenta por dentro. Perfeita para abrir o apetite.</p></div></article>
+    <article><svg aria-hidden="true"><use href="#queijo"/></svg><div><h3>Queijo coalho</h3><p>Marcado pela grelha, crocante por fora e puxando por dentro.</p></div></article>
+  </div>
+  <p class="nota" style="margin-top:22px">Sugestões de cardápio. Os cortes e acompanhamentos são combinados no orçamento.</p>
+</div></section>
+
+<section class="band" id="festa"><div class="in">
+  <h2>Você recebe os convidados. O Tizi recebe o fogo.</h2>
+  <ol class="passos">
+    <li><h3>Conte como é a festa</h3><p>Data, lugar e quantas pessoas vêm. Com isso já dá para começar o orçamento.</p></li>
+    <li><h3>Monte o cardápio</h3><p>Escolha as carnes e os acompanhamentos com quem entende de brasa. O pão de alho é presença garantida.</p></li>
+    <li><h3>Aproveite o seu dia</h3><p>Nada de passar a festa virando espeto. A carne sai no ponto e você fica na mesa, com a sua gente.</p></li>
+  </ol>
+  <ul class="festas"><li>Aniversários</li><li>Casamentos</li><li>Empresas</li><li>Confraternizações</li><li>Domingo em família</li></ul>
+</div></section>
+
+<section class="band" id="orcamento"><div class="in duo" style="align-items:start">
+  <div>
+    <h2>Já deu fome? Garanta a sua data</h2>
+    <p>Preencha o básico e a mensagem sai pronta para o WhatsApp do Tizi.</p>
+    <dl class="dados">
+      <div><dt>WhatsApp</dt><dd data-d="whatsapp" data-falta="Preencher: número com DDD"></dd></div>
+      <div><dt>Instagram</dt><dd data-d="instagram" data-falta="Preencher: @ do Instagram"></dd></div>
+      <div><dt>Região atendida</dt><dd data-d="regiao" data-falta="Preencher: cidade e região"></dd></div>
+    </dl>
+  </div>
+  <form id="pedido">
+    <label class="todo" for="nome">Seu nome<input id="nome" autocomplete="name"></label>
+    <label class="todo" for="tipo">Tipo de festa<select id="tipo"><option>Aniversário</option><option>Casamento</option><option>Evento de empresa</option><option>Confraternização</option><option>Reunião de família</option><option>Outro</option></select></label>
+    <label for="gente">Convidados<input id="gente" type="number" min="1" inputmode="numeric"></label>
+    <label for="dia">Data<input id="dia" type="date"></label>
+    <label class="todo" for="cidade">Sua cidade ou bairro<input id="cidade" autocomplete="address-level2"></label>
+    <div class="loc">
+      <button type="button" id="btnloc">📍 Usar minha localização atual</button>
+      <span class="st" id="stloc"></span>
+    </div>
+    <label class="aceite todo"><input type="checkbox" id="aceito"><span>Li e aceito os <button type="button" class="linkt" id="abretermo">termos de uso e a política de privacidade</button>, inclusive o uso dos dados que eu informar.</span></label>
+    <a class="btn todo" id="enviar" href="https://wa.me/" target="_blank" rel="noopener" aria-disabled="true"><svg aria-hidden="true"><use href="#zap"/></svg>Chamar no WhatsApp</a>
+  </form>
+</div></section>
+</main>
+
+<footer><img src="logo.webp" width="84" height="84" alt=""><p>Tizi Brasa, buffet de churrasco e pão de alho artesanal.</p><button type="button" class="linkt" id="abretermo2">Termos de uso e privacidade</button></footer>
+
+<div class="cbar" id="cbar" hidden role="region" aria-label="Aviso de privacidade">
+  <p>Usamos os dados que você envia no formulário. Ao continuar, você aceita os <button type="button" class="linkt" id="abretermo3">Termos e a Política de privacidade</button>. Para sabermos a região do seu evento, pediremos a sua localização — o seu navegador vai perguntar e você decide se permite.</p>
+  <div class="cacoes">
+    <button type="button" class="cver" id="cbver">Ler termos</button>
+    <button type="button" class="cok" id="cbok">Aceitar e continuar</button>
+  </div>
+</div>
+
+<dialog id="termo" aria-labelledby="tt">
+  <div class="mcab"><h3 id="tt">Termos de uso e privacidade</h3><button type="button" class="mx" id="fechatermo" aria-label="Fechar">×</button></div>
+  <div class="mbody">
+    <div class="mark"><strong>Modelo para a cliente revisar.</strong> Preencha os campos em destaque e, antes de publicar, peça a um advogado para conferir, principalmente os pontos de LGPD. As partes marcadas com fundo claro são para preencher.</div>
+
+    <h4>1. Quem somos</h4>
+    <p>Este site é do <span class="ph">Tizi Brasa — nome completo / razão social</span>, buffet de churrasco e pão de alho, inscrito no <span class="ph">CPF ou CNPJ</span>, com contato pelo WhatsApp <span class="ph">número com DDD</span> e e-mail <span class="ph">e-mail</span>. Ao usar o site e enviar seus dados, você concorda com estes termos.</p>
+
+    <h4>2. O que o site faz</h4>
+    <p>Apresenta os serviços de churrasco e pão de alho e permite pedir um orçamento. Ao enviar o formulário, você é levado ao WhatsApp com uma mensagem já preenchida, que só é enviada quando você confirmar no próprio WhatsApp.</p>
+
+    <h4>3. Dados que coletamos</h4>
+    <ul>
+      <li><strong>Dados que você digita:</strong> nome, tipo de festa, número de convidados, data, cidade ou bairro.</li>
+      <li><strong>Localização atual:</strong> usada para sabermos a região do seu evento. Aceitar o aviso no rodapé <em>não</em> coleta a sua localização sozinho: ao aceitar (ou ao clicar em "Usar minha localização atual"), o seu próprio navegador mostra um pedido e só então, se você permitir, a localização é compartilhada. Você pode recusar e digitar a cidade à mão.</li>
+    </ul>
+
+    <h4>4. Para que usamos</h4>
+    <p>Apenas para preparar o orçamento e falar com você sobre o seu evento. Não vendemos nem repassamos seus dados para terceiros sem o seu consentimento, salvo exigência legal.</p>
+
+    <h4>5. Seus direitos (LGPD)</h4>
+    <p>Você pode, a qualquer momento, pedir acesso, correção ou exclusão dos seus dados, retirar o consentimento e saber com quem eles foram compartilhados. Basta falar conosco pelos contatos acima. Guardamos os dados somente pelo tempo necessário para o atendimento.</p>
+
+    <h4>6. Cookies</h4>
+    <p>Este site <span class="ph">usa / não usa</span> cookies ou ferramentas de medição. <span class="ph">Se usar, descreva aqui quais e para quê.</span></p>
+
+    <h4>7. Mudanças</h4>
+    <p>Estes termos podem ser atualizados. A versão em vigor é sempre a publicada nesta página. Última atualização: <span class="ph">data</span>.</p>
+
+    <button type="button" class="btn" id="entenditermo"><svg aria-hidden="true"><use href="#zap"/></svg>Entendi e aceito</button>
+  </div>
+</dialog>
+
+<script>{
+/* ===== PREENCHA AQUI OS DADOS DO TIZI BRASA (entre as aspas) ===== */
+const DADOS = {
+  whatsapp: '',   // com DDD, ex.: (DD) 9XXXX-XXXX
+  instagram: '',  // ex.: @nomedoperfil
+  regiao: ''      // cidade e região atendida
+};
+/* ================================================================= */
+
+for (const e of document.querySelectorAll('[data-d]')) {
+  const v = DADOS[e.dataset.d];
+  const s = document.createElement('span');
+  s.textContent = v || e.dataset.falta;
+  if (!v) s.className = 'falta';
+  e.append(s);
+}
+
+// Mensagem do WhatsApp
+const $ = i => document.getElementById(i);
+let geo = '';
+
+const monta = () => {
+  const l = ['Olá, Tizi! Quero um orçamento de churrasco.'];
+  if ($('nome').value.trim()) l.push('Nome: ' + $('nome').value.trim());
+  l.push('Festa: ' + $('tipo').value);
+  if ($('gente').value) l.push('Convidados: ' + $('gente').value);
+  if ($('dia').value) l.push('Data: ' + $('dia').value.split('-').reverse().join('/'));
+  if ($('cidade').value.trim()) l.push('Cidade/bairro: ' + $('cidade').value.trim());
+  if (geo) l.push('Localização: ' + geo);
+  let n = DADOS.whatsapp.replace(/\D/g, '');
+  if (n && n.length <= 11) n = '55' + n;
+  $('enviar').href = 'https://wa.me/' + n + '?text=' + encodeURIComponent(l.join('\n'));
+  // Só libera o botão depois do aceite dos termos
+  const ok = $('aceito').checked;
+  $('enviar').style.opacity = ok ? '1' : '.5';
+  $('enviar').style.pointerEvents = ok ? 'auto' : 'none';
+  $('enviar').setAttribute('aria-disabled', ok ? 'false' : 'true');
+};
+$('pedido').addEventListener('input', monta);
+$('pedido').addEventListener('change', monta);
+$('pedido').addEventListener('submit', e => { e.preventDefault(); if ($('aceito').checked) $('enviar').click(); });
+
+// Pede a localização ao navegador (sempre com o aviso nativo; nada é coletado sozinho)
+const pedirLocal = () => {
+  const s = $('stloc');
+  if (!navigator.geolocation) { if (s) s.textContent = 'Seu navegador não oferece localização.'; return; }
+  if (s) s.textContent = 'Aguardando a sua permissão...';
+  navigator.geolocation.getCurrentPosition(
+    p => { geo = p.coords.latitude.toFixed(5) + ', ' + p.coords.longitude.toFixed(5); if (s) s.textContent = '✓ Localização adicionada ao pedido.'; monta(); },
+    err => { if (s) s.textContent = err.code === 1 ? 'Permissão recusada. Você pode digitar a cidade acima.' : 'Localização indisponível agora.'; }
+  );
+};
+$('btnloc').addEventListener('click', pedirLocal);
+
+// Modal dos termos (leitura opcional)
+const dlg = $('termo'), abre = () => { if (!dlg.open) dlg.showModal(); }, fecha = () => dlg.close();
+for (const id of ['abretermo', 'abretermo2', 'abretermo3', 'cbver']) $(id).addEventListener('click', abre);
+$('fechatermo').addEventListener('click', fecha);
+
+// Aceite: marca o consentimento, esconde a faixa e pede a localização (via navegador)
+const bar = $('cbar');
+const aceitar = () => {
+  $('aceito').checked = true; monta();
+  try { localStorage.setItem('tizi-aceite', '1'); } catch (e) {}
+  bar.hidden = true; fecha();
+  pedirLocal();
+};
+$('cbok').addEventListener('click', aceitar);
+$('entenditermo').addEventListener('click', aceitar);
+
+// Faixa aparece na primeira visita; quem já aceitou não vê de novo
+let visto = false;
+try { visto = localStorage.getItem('tizi-aceite') === '1'; } catch (e) {}
+if (visto) $('aceito').checked = true;
+else bar.hidden = false;
+
+monta();
+
+// Fogo e carvão do topo
+let k = 7; const r = () => (k = k * 16807 % 2147483647) / 2147483647;
+const fl = 'M0 0C-46-6-52-54-28-92c4 20 12 24 16 26C-22-110 4-140 14-176c4 40 40 62 40 112C54-20 34 2 0 0Z';
+let f = '', c = '';
+for (let x = -40; x < 1460; x += 74) {
+  const s = 1 + r() * .75;
+  f += `<g transform="translate(${x} 400) scale(${s})"><path class="fg" d="${fl}" fill="#b5321a"/></g><g transform="translate(${x + 8} 404) scale(${s * .62})"><path class="fg" d="${fl}" fill="#f27a2a"/></g><g transform="translate(${x + 10} 406) scale(${s * .32})"><path class="fg" d="${fl}" fill="#ffd27a"/></g>`;
+}
+for (let linha = 0; linha < 3; linha++) for (let x = -50; x < 1450; x += 62) {
+  const X = x + r() * 30, Y = 372 + linha * 30, w = 38 + r() * 16, h = 20 + r() * 10;
+  const p = (a, b) => `${(X + a * w).toFixed(0)} ${(Y + b * h).toFixed(0)}`;
+  c += `<path d="M${p(-1, .2)}L${p(-.6, -.8)}L${p(.2, -1)}L${p(.9, -.5)}L${p(1, .5)}L${p(.3, 1)}L${p(-.7, .9)}Z" fill="${['#2a130b', '#3a160b', '#1c0e08'][r() * 3 | 0]}" stroke="#e2531f" stroke-width="4"/><path d="M${p(-.6, -.3)}L${p(-.1, .1)}L${p(.5, -.3)}" fill="none" stroke="${r() > .5 ? '#ff9a3d' : '#b5321a'}" stroke-width="4"/>`;
+}
+$('chamas').innerHTML = f; $('carvao').innerHTML = c;
+}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
